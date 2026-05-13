@@ -1,0 +1,3 @@
+https://example.com/login?next=/dash&utm_source=newsletter
+[docs](https://example.com/api/v1/status)
+//cdn.example.org/static/app.js

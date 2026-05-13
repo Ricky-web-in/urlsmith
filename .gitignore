@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+
+# Output files
+*.jsonl
+*.csv
+results/
+output/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
